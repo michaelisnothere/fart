@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<form th:action="@{/employees/edit}" th:object="${employee}" method="post">
+    <input type="hidden" th:field="*{id}"/>
+    Name: <input th:field="*{name}"/><br/>
+    Department: <input th:field="*{department}"/><br/>
+    <button type="submit">Update</button>
+</form>
+</body>
+</html>
